@@ -20,3 +20,5 @@ class FooClass {
   }
 }
 ```
+
+the `Injector` and `Module`s do not use the decorators, nor do they care how the dependencies were attached, only that the property with the correct symbol exists.
